@@ -1,0 +1,5 @@
+streamlit
+google-genai
+tavily-python
+python-dotenv
+yt-dlp
